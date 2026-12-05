@@ -237,6 +237,16 @@ export function getInitials(fullName: string | null) {
 
 export const PARAMETRIC_MODELS: ModelConfig[] = [
   {
+    id: 'anthropic/qwen3-vl-30b-a3b',
+    name: 'Qwen3-VL 30B (local)',
+    description:
+      'Self-hosted Qwen3-VL-30B-A3B-Instruct-FP8 on the local vLLM server',
+    provider: 'Anthropic',
+    supportsTools: true,
+    supportsThinking: false,
+    supportsVision: true,
+  },
+  {
     id: 'google/gemini-4-carbon',
     name: 'Gemini 4 Carbon',
     description: 'Latest Google model with excellent multi-modal capabilities',
