@@ -237,6 +237,16 @@ export function getInitials(fullName: string | null) {
 
 export const PARAMETRIC_MODELS: ModelConfig[] = [
   {
+    id: 'custom/exl3-wide',
+    name: 'GLM-5.3 Flash (godspeed)',
+    description:
+      'Self-hosted GLM-5.3-Flash FP4 (abliterated) on the godspeed vLLM server',
+    provider: 'Z.AI',
+    supportsTools: true,
+    supportsThinking: false,
+    supportsVision: true,
+  },
+  {
     id: 'anthropic/qwen3-vl-30b-a3b',
     name: 'Qwen3-VL 30B (local)',
     description:

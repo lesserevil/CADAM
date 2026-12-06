@@ -205,6 +205,9 @@ const MODEL_PRICES: Record<string, ModelPrice> = {
     cacheRead: 0.03,
     cacheWrite: 0.15,
   },
+
+  // Self-hosted on the godspeed box (custom/ provider) — no marginal cost.
+  'custom/exl3-wide': { input: 0, output: 0 },
 };
 
 const FALLBACK_MODEL_PRICE = { input: 15, output: 75 };
